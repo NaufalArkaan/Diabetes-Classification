@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+bin/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (opsional, jika datasetnya sangat besar)
+*.csv
