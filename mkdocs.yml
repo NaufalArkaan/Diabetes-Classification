@@ -33,6 +33,11 @@ nav:
   - Methodology: methodology.md
   - Results: results.md
   - Analysis: analysis.md
+  - Model: model.md
+  - Dataset: dataset.md
+  - Structure: project-structure.md
+  - Usage: usage.md
+  - Ethics: ethics.md
 
 markdown_extensions:
   - admonition
