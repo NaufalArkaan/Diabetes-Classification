@@ -36,8 +36,8 @@ nav:
   - Model: model.md
   - Dataset: dataset.md
   - Structure: project-structure.md
-  - Usage: usage.md
   - Ethics: ethics.md
+  - Demo: view-demo.md
 
 markdown_extensions:
   - admonition
